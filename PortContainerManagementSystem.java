@@ -50,7 +50,7 @@ public class PortContainerManagementSystem {
             System.out.println("[0] Exit");
             System.out.print("Enter choice: ");
             choice = sc.nextInt();
-            sc.nextLine(); // clear buffer
+            sc.nextLine();
 
             switch (choice) {
                 case 1:
